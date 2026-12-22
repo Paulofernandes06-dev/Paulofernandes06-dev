@@ -1,4 +1,4 @@
-### Olá, eu sou [Seu Nome] 👋
+### Olá, eu sou PAULO JOSÉ ALMEIDA FERNANDES JÚNIOR 👋
 
 Estudante de **Sistemas de Informação** e **Gerente de Suporte Técnico** no setor hospitalar, com experiência na gestão de infraestrutura crítica, mitigação de riscos, controle de demandas e administração de sistemas de missão crítica.
 
